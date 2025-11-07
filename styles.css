@@ -2,17 +2,17 @@
 
 body {
     font-family: "Poppins", sans-serif;
-    background: linear-gradient(135deg, #d3e0ff, #ffffff);
+    background: white;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 100vh;
     margin: 0;
+    height: 100vh;
 }
 
 h2 {
-    color: #000000;
+    color: black;
     margin-bottom: 20px;
 }
 
@@ -20,11 +20,11 @@ h2 {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 200px;
+    gap: 20px;
 }
 
 button {
-    background-color: #4b6cb7;
+    background-color: #212325;
     border: none;
     color: white;
     font-size: 24px;
@@ -35,7 +35,7 @@ button {
 }
 
 button:hover {
-    background-color: #182848;
+    background-color: #ff0000;
 }
 
 #main-image {
